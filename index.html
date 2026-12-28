@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Every Trigger: swing alerts from a wave-cross rule</title>
+<meta name="description" content="Every Trigger logs every signal one mechanical swing rule produces, winners and losers. General information only, not investment advice.">
+<style>
+  body { margin:0; background:#0e1116; color:#e6edf3; font:16px/1.6 system-ui, Segoe UI, Arial, sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:28px 22px 60px; }
+  h1 { font-size:28px; margin:8px 0 4px; } h2 { font-size:19px; margin:28px 0 8px; }
+  .tag { color:#8b949e; margin:0 0 18px; }
+  nav { display:flex; gap:18px; flex-wrap:wrap; padding:12px 0; border-bottom:1px solid #262d36; }
+  nav a, a { color:#58a6ff; }
+  .notice { background:#161b22; border:1px solid #262d36; border-radius:10px; padding:12px 16px; color:#c9d1d9; }
+  footer { margin-top:40px; color:#8b949e; font-size:13px; border-top:1px solid #262d36; padding-top:14px; }
+  img.icon { width:72px; height:72px; border-radius:16px; }
+</style>
+</head>
+<body>
+<main>
+  <nav>
+    <a href="./">Home</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
+  </nav>
+  <img class="icon" src="icon.png" alt="Every Trigger icon: a wave line crossing its signal line">
+  <h1>Every Trigger</h1>
+  <p class="tag">Swing alerts from a wave-cross rule. We log every trigger, including the losers.</p>
+
+  <p class="notice">General information only. Not investment advice or a recommendation.
+  Signals come from a mechanical rule and can lose money. Past signals do not predict future
+  results. Do your own research.</p>
+
+  <h2>What it is</h2>
+  <p>Every Trigger runs one published, mechanical rule on large US stocks and a few ETFs after the
+  market closes. When the rule's conditions are met, it records the signal: the ticker, the rule
+  that fired, the bar's date and closing price. Each signal is shared as a short post. The rule
+  describes conditions; it does not tell anyone what to do.</p>
+
+  <h2>How the rule works</h2>
+  <p>A wave oscillator is read on daily, weekly and monthly bars. Our buy signal fires when the
+  weekly wave line crosses above its signal line from a deep low, or when the monthly wave line
+  crosses above its signal line. Our sell signal fires on a daily or weekly turn down from a
+  stretched level, a weekly take-profit condition, or (from rules v2) a loss rule for stocks that
+  fall far below the fill and far behind the market. Every version of the rule is kept and
+  published with its dates.</p>
+
+  <h2>How results are scored</h2>
+  <p>Alerts are produced after the close; the next chance to trade is the next regular session,
+  and the price may have moved by then. Results assume a fill at the next session's open, after
+  assumed costs. Every signal is kept, winners and losers, and records are never edited.</p>
+
+  <h2>What testing found</h2>
+  <p>Alerts tell you when a rule's conditions are met. They aren't recommendations. In our
+  2018-2025 test on large US stocks, buying on random days usually did better than this rule's
+  entry signals.</p>
+
+  <h2>Who runs it</h2>
+  <p>Every Trigger is a free, personal, non-commercial project. It is not a registered investment
+  adviser, broker or analyst, and it does not manage money or give personal advice. Posts are
+  produced by a rule-based system. Contact: <a href="mailto:everytrigger.app@yahoo.com">everytrigger.app@yahoo.com</a></p>
+
+  <footer>
+    <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a><br>
+    Not investment advice. Signals can lose money.
+  </footer>
+</main>
+</body>
+</html>
